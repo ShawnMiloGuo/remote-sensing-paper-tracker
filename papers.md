@@ -2122,3 +2122,21 @@
 - 发表日期：2027-01
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜Detecting levees as continuous features in digital elevation models
+- 英文标题：Detecting levees as continuous features in digital elevation models
+- DOI：[10.1016/j.jag.2026.105684](https://doi.org/10.1016/j.jag.2026.105684)
+- 作者：Maarten Pronk; Matthijs Gawehn; Marieke A. Eleveld; Hugo Ledoux
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜Corrigendum to “LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision” [ISPRS J. Photogramm. Rem. Sens. 243 (2027) 348–363]
+- 英文标题：Corrigendum to “LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision” [ISPRS J. Photogramm. Rem. Sens. 243 (2027) 348–363]
+- DOI：[10.1016/j.isprsjprs.2026.11.037](https://doi.org/10.1016/j.isprsjprs.2026.11.037)
+- 作者：Xudong Hu; Zhiyuan Yan; Yanting Duan; Junxi Li; Liang Zhang; Xinyu Ni; Xian Sun
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

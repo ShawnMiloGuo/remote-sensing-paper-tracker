@@ -4268,7 +4268,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105684": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105684",
+      "title_en": "Detecting levees as continuous features in digital elevation models",
+      "title_zh": "",
+      "authors": "Maarten Pronk; Matthijs Gawehn; Marieke A. Eleveld; Hugo Ledoux",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2026-12",
+      "volume": "155",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105684",
+      "first_pushed_at": "2026-11-29",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.11.037": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.11.037",
+      "title_en": "Corrigendum to “LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision” [ISPRS J. Photogramm. Rem. Sens. 243 (2027) 348–363]",
+      "title_zh": "",
+      "authors": "Xudong Hu; Zhiyuan Yan; Yanting Duan; Junxi Li; Liang Zhang; Xinyu Ni; Xian Sun",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-01",
+      "volume": "243",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.037",
+      "first_pushed_at": "2026-11-29",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-11-28T06:12:48.551541+00:00"
+  "last_checked_at": "2026-11-29T05:31:45.171810+00:00"
 }
