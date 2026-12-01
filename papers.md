@@ -2140,3 +2140,120 @@
 - 发表日期：2027-01
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜Sample-wise dynamic weighting for daily precipitation merging over mainland China
+- 英文标题：Sample-wise dynamic weighting for daily precipitation merging over mainland China
+- DOI：[10.1016/j.jag.2026.105709](https://doi.org/10.1016/j.jag.2026.105709)
+- 作者：Hao Chen; Jianzhi Dong; Chi Xu; Carsten Montzka; Huiran Gao; Harry Vereecken
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation
+- 英文标题：Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation
+- DOI：[10.1016/j.jag.2026.105701](https://doi.org/10.1016/j.jag.2026.105701)
+- 作者：Haibin Ye; Chaoyu Yang; Shilin Tang; Chuqun Chen; Yupeng Liu
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜A multi-stage remote-sensing hybrid framework for field-scale winter-wheat phenology across the U.S. Hard Red Winter belt
+- 英文标题：A multi-stage remote-sensing hybrid framework for field-scale winter-wheat phenology across the U.S. Hard Red Winter belt
+- DOI：[10.1016/j.jag.2026.105666](https://doi.org/10.1016/j.jag.2026.105666)
+- 作者：Vlasios Mangidis; German Mandrini; Ignacio A. Ciampitti
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜Improved altimetry sea-level grids for monitoring Caspian Sea level variability with a regional inverse barometer correction
+- 英文标题：Improved altimetry sea-level grids for monitoring Caspian Sea level variability with a regional inverse barometer correction
+- DOI：[10.1016/j.jag.2026.105706](https://doi.org/10.1016/j.jag.2026.105706)
+- 作者：Jiajia Yuan; Jianli Chen; Dongju Peng; Yufeng Nie
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜An operational framework for remote sensing-based mapping of canadian fire behaviour prediction system fuel types across Alberta, Canada
+- 英文标题：An operational framework for remote sensing-based mapping of canadian fire behaviour prediction system fuel types across Alberta, Canada
+- DOI：[10.1016/j.jag.2026.105697](https://doi.org/10.1016/j.jag.2026.105697)
+- 作者：Gonzalo Gavilán-Acuña; Joseph Rakosfky; Joanna Wand
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 349｜A new framework for generating satellite-derived multi-year and seasonal biomass-burning smoke plume height climatology over the contiguous United States
+- 英文标题：A new framework for generating satellite-derived multi-year and seasonal biomass-burning smoke plume height climatology over the contiguous United States
+- DOI：[10.1016/j.rse.2026.115805](https://doi.org/10.1016/j.rse.2026.115805)
+- 作者：Shuai An; Xiaoyang Zhang; Fangjun Li; Mark A. Cochrane; Daniel Tong; Jun Wang
+- 卷期：Volume 349
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜Frequency-decoupled invertible deep unfolding hyperspectral reconstruction with snapshot short-wave infrared metasurface
+- 英文标题：Frequency-decoupled invertible deep unfolding hyperspectral reconstruction with snapshot short-wave infrared metasurface
+- DOI：[10.1016/j.isprsjprs.2026.11.031](https://doi.org/10.1016/j.isprsjprs.2026.11.031)
+- 作者：Xiaoyang Wu; Ziqin Zhang; Pan Liu; Yongqiang Zhao; Mohamed Reda; Nashwa El-Bendary
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜Mask2Subs: a diffusion-model-based method for generating InSAR wrapped interferograms in mining areas
+- 英文标题：Mask2Subs: a diffusion-model-based method for generating InSAR wrapped interferograms in mining areas
+- DOI：[10.1016/j.isprsjprs.2026.11.047](https://doi.org/10.1016/j.isprsjprs.2026.11.047)
+- 作者：Haipeng Yu; Wu Zhu; Ruixuan Zhang; Baodi Fan; Doudou Ren; Junjie Xu; Yue Wang; Tong Yang; Haixing Shang; Jiewei Zhan
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation
+- 英文标题：TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation
+- DOI：[10.1016/j.isprsjprs.2026.11.018](https://doi.org/10.1016/j.isprsjprs.2026.11.018)
+- 作者：Peng Sun; Haili Sun; Hui Li; Yuhang Dong; Ruofei Zhong; Bojun Li; Mingquan Wang
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition
+- 英文标题：DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition
+- DOI：[10.1016/j.isprsjprs.2026.11.032](https://doi.org/10.1016/j.isprsjprs.2026.11.032)
+- 作者：Jiakai Lu; Jun Liu; Lan Qin; Min Li
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction
+- 英文标题：OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction
+- DOI：[10.1016/j.isprsjprs.2026.11.029](https://doi.org/10.1016/j.isprsjprs.2026.11.029)
+- 作者：Yuan Yuan; Ming Zhang; Juncheng Ji; Zeng-Guang Zhou; Ying Yu; Qingshan Liu
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜Text-mediated optimal transport network for remote sensing semantic change detection
+- 英文标题：Text-mediated optimal transport network for remote sensing semantic change detection
+- DOI：[10.1016/j.isprsjprs.2026.11.026](https://doi.org/10.1016/j.isprsjprs.2026.11.026)
+- 作者：Xu Tang; Weihao Jiang; Jingjing Ma; Xiangrong Zhang; Fang Liu; Licheng Jiao
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 243｜Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model
+- 英文标题：Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model
+- DOI：[10.1016/j.isprsjprs.2026.11.040](https://doi.org/10.1016/j.isprsjprs.2026.11.040)
+- 作者：Liaoran Gao; Erqi Xu; Lorenzo Bruzzone
+- 卷期：Volume 243
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
