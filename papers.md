@@ -2257,3 +2257,84 @@
 - 发表日期：2027-01
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜Development and evaluation of an enhanced thermal sampling depth correction method for passive microwave land surface temperature retrieval over arid and semi-arid regions
+- 英文标题：Development and evaluation of an enhanced thermal sampling depth correction method for passive microwave land surface temperature retrieval over arid and semi-arid regions
+- DOI：[10.1016/j.jag.2026.105688](https://doi.org/10.1016/j.jag.2026.105688)
+- 作者：Zihao Zuo; Ji Zhou; Wenbin Tang; Jikai Duan; Frank-Michael Göttsche; Roland Vogt
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜A three-component decomposition method adapted to rice growth monitoring for Sentinel-1 dual-pol data
+- 英文标题：A three-component decomposition method adapted to rice growth monitoring for Sentinel-1 dual-pol data
+- DOI：[10.1016/j.jag.2026.105703](https://doi.org/10.1016/j.jag.2026.105703)
+- 作者：Chuang Liu; Lingli Zhao; Weidong Sun; Hongtao Shi; Jie Yang; Lei Shi; Qi Dou; Jiaxin Qian; Xinyi Zhang; Juan M. Lopez-Sanchez
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜A novel partition-based JONSWAP refraction correction method for airborne photon-counting LiDAR (GeologyObserver-1) bathymetry
+- 英文标题：A novel partition-based JONSWAP refraction correction method for airborne photon-counting LiDAR (GeologyObserver-1) bathymetry
+- DOI：[10.1016/j.jag.2026.105705](https://doi.org/10.1016/j.jag.2026.105705)
+- 作者：Yifu Chen; Xingyu Zhu; Yuan Le; Bin Xu; Lin Wu; Rongke Liu; Lizhe Wang
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜Evaluating MODIS and Sentinel-3 burned area products for detecting spatial attributes of New Zealand wildfires
+- 英文标题：Evaluating MODIS and Sentinel-3 burned area products for detecting spatial attributes of New Zealand wildfires
+- DOI：[10.1016/j.jag.2026.105696](https://doi.org/10.1016/j.jag.2026.105696)
+- 作者：Shasha Wu; Laura Kiely; Shana Gross
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 349｜Calibrated uncertainty for Sentinel-1 small-baseline InSAR rates: A three-component spectral stochastic model with out-of-sample validation
+- 英文标题：Calibrated uncertainty for Sentinel-1 small-baseline InSAR rates: A three-component spectral stochastic model with out-of-sample validation
+- DOI：[10.1016/j.rse.2026.115803](https://doi.org/10.1016/j.rse.2026.115803)
+- 作者：Gaël Kermarrec; Joseph L. Awange
+- 卷期：Volume 349
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 349｜From point to pixel: A radiative transfer–based physical upscaling framework for validating land surface temperature
+- 英文标题：From point to pixel: A radiative transfer–based physical upscaling framework for validating land surface temperature
+- DOI：[10.1016/j.rse.2026.115793](https://doi.org/10.1016/j.rse.2026.115793)
+- 作者：Yuanliang Cheng; Zhao-Liang Li; Li Ni; José A. Sobrino; Xiujuan Li; Xingxing Zhang; Yitao Li; Qiancheng Wei; Huanyu Zhang; Hua Wu
+- 卷期：Volume 349
+- 发表日期：2027-01
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Incremental motion averaging for structure from motion
+- 英文标题：Incremental motion averaging for structure from motion
+- DOI：[10.1016/j.isprsjprs.2026.11.034](https://doi.org/10.1016/j.isprsjprs.2026.11.034)
+- 作者：Xiang Gao; Menghan Li; Hainan Cui; Yangdong Liu; Wantao Huang; Shuhan Shen
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Boundary-aware viewpoint planning for urban 3D reconstruction via min-cost flow
+- 英文标题：Boundary-aware viewpoint planning for urban 3D reconstruction via min-cost flow
+- DOI：[10.1016/j.isprsjprs.2026.11.038](https://doi.org/10.1016/j.isprsjprs.2026.11.038)
+- 作者：Yao Li; Shenhui Hu; Qixiang Nie; Yifeng Pan; Xiang Li; Ming Zhang; Li Yan; Hong Xie
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜DiffX-P3: A spatially explicit XGeoAI framework for physics-informed generative landslide forecasting
+- 英文标题：DiffX-P3: A spatially explicit XGeoAI framework for physics-informed generative landslide forecasting
+- DOI：[10.1016/j.isprsjprs.2026.11.022](https://doi.org/10.1016/j.isprsjprs.2026.11.022)
+- 作者：Yuansan Liu; Antoinette Tordesillas; Emanuele Intrieri; Federico Raspini; Stefano Szakolczai; James Bailey; Patrick Bellett; Leonnardo Probst
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
