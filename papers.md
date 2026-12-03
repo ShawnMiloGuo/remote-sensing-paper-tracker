@@ -2338,3 +2338,75 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜Revealing the spatio-temporal pattern of the aging population using the Spatial-Leslie model
+- 英文标题：Revealing the spatio-temporal pattern of the aging population using the Spatial-Leslie model
+- DOI：[10.1016/j.jag.2026.105695](https://doi.org/10.1016/j.jag.2026.105695)
+- 作者：Anqi Chen; Kai Cao; Xuying Bai; Xia Li; Qiushi Feng; Ruijun Wu
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜A hybrid spatiotemporal model for estimating daily NO2 concentrations across Israel
+- 英文标题：A hybrid spatiotemporal model for estimating daily NO2 concentrations across Israel
+- DOI：[10.1016/j.jag.2026.105710](https://doi.org/10.1016/j.jag.2026.105710)
+- 作者：Mike Z. He; Junchen Xiong; Ellen Ren; Michael Dorman; Tamar Wainstock; Anat Heilper; Itai Kloog; Maayan Yitshak-Sade
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜Global annual mapping of terrestrial ecosystem local climate regulation services at 1-km resolution using multi-source remote sensing and climate data (2001–2024)
+- 英文标题：Global annual mapping of terrestrial ecosystem local climate regulation services at 1-km resolution using multi-source remote sensing and climate data (2001–2024)
+- DOI：[10.1016/j.jag.2026.105712](https://doi.org/10.1016/j.jag.2026.105712)
+- 作者：Yuhang Tian; Yanmin Shuai; Kun Xiao; Yanqing Zhou; Xuewen Zhou; Jingfeng Xiong; Yu Cao; Artur Pedro Madal; Qinchuan Xin
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites
+- 英文标题：Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites
+- DOI：[10.1016/j.jag.2026.105700](https://doi.org/10.1016/j.jag.2026.105700)
+- 作者：Zheng Xu; Yuqi Lei; Guang Zheng; Wen Xiao; Lunche Wang; Shaoqiang Wang
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜A LandTrendr-Prophet method for seamless urban land surface temperature reconstruction considering land cover change
+- 英文标题：A LandTrendr-Prophet method for seamless urban land surface temperature reconstruction considering land cover change
+- DOI：[10.1016/j.jag.2026.105716](https://doi.org/10.1016/j.jag.2026.105716)
+- 作者：Long Li; Peiqi Yang; Wenfeng Zhan; Lu Jiang; Qin Ma; Jing Liu
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Activation-based examples for explainability in semantic segmentation of SAR imagery
+- 英文标题：Activation-based examples for explainability in semantic segmentation of SAR imagery
+- DOI：[10.1016/j.isprsjprs.2026.11.019](https://doi.org/10.1016/j.isprsjprs.2026.11.019)
+- 作者：Janes Luc Sanne; Ronny Hänsch
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity
+- 英文标题：Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity
+- DOI：[10.1016/j.isprsjprs.2026.11.041](https://doi.org/10.1016/j.isprsjprs.2026.11.041)
+- 作者：Jiawei Chen; Italo Moletto-Lobos; Belen Franch; Stefano Mariani; Chiara Corbari
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜RI-Loc: Cross-view localization via fine-grained matching and robust ray intersection
+- 英文标题：RI-Loc: Cross-view localization via fine-grained matching and robust ray intersection
+- DOI：[10.1016/j.isprsjprs.2026.11.035](https://doi.org/10.1016/j.isprsjprs.2026.11.035)
+- 作者：Mingtao Xiong; Yongjun Zhang; Dong Wei; Zhi Zheng; Yongxiang Yao; Mengxin Wang; Qiong Wu; Xuejun Huang; Panwang Xia; Yi Wan
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
