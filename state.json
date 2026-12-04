@@ -4844,7 +4844,25 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105704": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105704",
+      "title_en": "MSTAS: a multi-pattern spatiotemporal adaptive sampling method for environmental sensor placement",
+      "title_zh": "",
+      "authors": "Xinmeng Zhou; Junfeng Gu; Xue Yang; Yuanyuan Li; Qingfeng Guan",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2026-12",
+      "volume": "155",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105704",
+      "first_pushed_at": "2026-12-04",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-03T23:41:03.795928+00:00"
+  "last_checked_at": "2026-12-04T12:53:51.400072+00:00"
 }

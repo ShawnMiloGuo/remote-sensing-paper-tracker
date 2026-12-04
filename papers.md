@@ -2410,3 +2410,12 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜MSTAS: a multi-pattern spatiotemporal adaptive sampling method for environmental sensor placement
+- 英文标题：MSTAS: a multi-pattern spatiotemporal adaptive sampling method for environmental sensor placement
+- DOI：[10.1016/j.jag.2026.105704](https://doi.org/10.1016/j.jag.2026.105704)
+- 作者：Xinmeng Zhou; Junfeng Gu; Xue Yang; Yuanyuan Li; Qingfeng Guan
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
