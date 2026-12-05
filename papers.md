@@ -2419,3 +2419,48 @@
 - 发表日期：2026-12
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜Fire recurrence and precipitation variability are associated with persistent post-fire spectral alteration in a non-fire-adapted Andean ecosystem
+- 英文标题：Fire recurrence and precipitation variability are associated with persistent post-fire spectral alteration in a non-fire-adapted Andean ecosystem
+- DOI：[10.1016/j.jag.2026.105717](https://doi.org/10.1016/j.jag.2026.105717)
+- 作者：Bruno Kadafi Cardenas Morales; Yirme Yohu Gómez Ccochachi; Solón Dante Carhuallanqui Ibarra; Rubén Ñaupari Molina; Juan Carlos Terres León; Olga Karina Durand De La O; Cecilia Choque Pomasunco; Freddy Grover Rivera Garmendi; Crispin H.W. Barnes; L. De Los Santos Valladares
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Photon recollision probability in canopy radiative transfer: point-wise, scattering-order, and effective formulations
+- 英文标题：Photon recollision probability in canopy radiative transfer: point-wise, scattering-order, and effective formulations
+- DOI：[10.1016/j.rse.2026.115806](https://doi.org/10.1016/j.rse.2026.115806)
+- 作者：Peiqi Yang; Yingjie Wang; Dalei Han; Hongliang Fang; Wenjie Fan; Wout Verhoef
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Evaluation of machine learning retrievals of atmospheric profiles from microwave sounders: intercomparison of ATMS, TROPICS, and TMS
+- 英文标题：Evaluation of machine learning retrievals of atmospheric profiles from microwave sounders: intercomparison of ATMS, TROPICS, and TMS
+- DOI：[10.1016/j.rse.2026.115801](https://doi.org/10.1016/j.rse.2026.115801)
+- 作者：Dingdong Li; Mitchell Goldberg; Said A. Mejia-Manrique; Andrew Dixon; Satya Kalluri; Lihang Zhou
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Optimal estimation of far-red sun-induced chlorophyll fluorescence from high altitude airborne observations
+- 英文标题：Optimal estimation of far-red sun-induced chlorophyll fluorescence from high altitude airborne observations
+- DOI：[10.1016/j.rse.2026.115807](https://doi.org/10.1016/j.rse.2026.115807)
+- 作者：Wonseok Choi; Youngryel Ryu; Regina Eckert; Philip G. Brodrick; Anirudh Belwalkar; Niklas Bohn; Evan Greenberg; Tomas Poblete; Pablo J. Zarco-Tejada
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Canopy occlusion weakens anisotropy of artificial light at night: Evidence from multi-angle UAV observations and semi-empirical modeling
+- 英文标题：Canopy occlusion weakens anisotropy of artificial light at night: Evidence from multi-angle UAV observations and semi-empirical modeling
+- DOI：[10.1016/j.rse.2026.115808](https://doi.org/10.1016/j.rse.2026.115808)
+- 作者：Jinjin Li; Zhuosen Wang; Gabriela Schaepman-Strub; Ji Wu; Xi Li
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
