@@ -2464,3 +2464,21 @@
 - 发表日期：2027-03
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing
+- 英文标题：Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing
+- DOI：[10.1016/j.jag.2026.105714](https://doi.org/10.1016/j.jag.2026.105714)
+- 作者：Xiuguang Yao; Chaoqian Xu; Wenjie Peng; Hong Wang; Bao Zhang; Xiongwei Ma; Qi Zhang; Yuqing Liu; Yibin Yao; Yunzheng Huang
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation
+- 英文标题：Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation
+- DOI：[10.1016/j.isprsjprs.2026.11.010](https://doi.org/10.1016/j.isprsjprs.2026.11.010)
+- 作者：Xiaowo Xu; Xiaoling Zhang; Shunjun Wei; Jun Shi; Wensi Zhang; Yunqi Wang; Tianwen Zhang; Tianjiao Zeng
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

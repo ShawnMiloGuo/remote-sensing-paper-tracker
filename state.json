@@ -4952,7 +4952,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105714": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105714",
+      "title_en": "Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing",
+      "title_zh": "",
+      "authors": "Xiuguang Yao; Chaoqian Xu; Wenjie Peng; Hong Wang; Bao Zhang; Xiongwei Ma; Qi Zhang; Yuqing Liu; Yibin Yao; Yunzheng Huang",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2026-12",
+      "volume": "155",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105714",
+      "first_pushed_at": "2026-12-06",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.11.010": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.11.010",
+      "title_en": "Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation",
+      "title_zh": "",
+      "authors": "Xiaowo Xu; Xiaoling Zhang; Shunjun Wei; Jun Shi; Wensi Zhang; Yunqi Wang; Tianwen Zhang; Tianjiao Zeng",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.010",
+      "first_pushed_at": "2026-12-06",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-05T05:56:06.381681+00:00"
+  "last_checked_at": "2026-12-06T05:43:50.272641+00:00"
 }
