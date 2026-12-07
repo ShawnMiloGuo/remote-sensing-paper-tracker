@@ -4988,7 +4988,25 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105713": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105713",
+      "title_en": "WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing",
+      "title_zh": "",
+      "authors": "Haipeng Chen; Shidong Wang; Zhiyu Li; Na Wang; Jun Yang; Jingfan Wang; Hebing Zhang; Haoyang Du",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2026-12",
+      "volume": "155",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105713",
+      "first_pushed_at": "2026-12-07",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-06T05:43:50.272641+00:00"
+  "last_checked_at": "2026-12-07T06:06:15.595707+00:00"
 }

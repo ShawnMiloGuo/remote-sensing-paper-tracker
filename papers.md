@@ -2482,3 +2482,12 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing
+- 英文标题：WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing
+- DOI：[10.1016/j.jag.2026.105713](https://doi.org/10.1016/j.jag.2026.105713)
+- 作者：Haipeng Chen; Shidong Wang; Zhiyu Li; Na Wang; Jun Yang; Jingfan Wang; Hebing Zhang; Haoyang Du
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

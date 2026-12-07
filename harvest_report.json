@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-06T05:43:50.272641+00:00",
+  "run_at": "2026-12-07T06:06:15.595707+00:00",
   "journals": {
     "JAG": {
       "rss_entries": 100,
       "rss_dois": 0,
-      "crossref_records": 38,
+      "crossref_records": 39,
       "target_volume": "155",
       "target_issue": null,
       "issue_completeness_verified": false,
@@ -13,7 +13,7 @@
       "rss_dois_not_in_volume": 0
     },
     "RSE": {
-      "rss_entries": 42,
+      "rss_entries": 40,
       "rss_dois": 0,
       "crossref_records": 4,
       "target_volume": "350",
@@ -30,7 +30,7 @@
       "target_volume": "244",
       "target_issue": null,
       "issue_completeness_verified": false,
-      "new_records": 1,
+      "new_records": 0,
       "errors": [],
       "rss_dois_not_in_volume": 0
     },
