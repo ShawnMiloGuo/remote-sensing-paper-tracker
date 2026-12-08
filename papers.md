@@ -2491,3 +2491,48 @@
 - 发表日期：2026-12
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes
+- 英文标题：SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes
+- DOI：[10.1016/j.jag.2026.105702](https://doi.org/10.1016/j.jag.2026.105702)
+- 作者：Yifan Sun; Chenguang Dai; Yongsheng Zhang; Song Ji; Min Xie; Bing Liu; Xin Wang; Bing Wang; Hanyun Wang
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜Bridging accuracy and robustness in land surface temperature retrieval: An uncertainty-aware calibration framework for split-window algorithms
+- 英文标题：Bridging accuracy and robustness in land surface temperature retrieval: An uncertainty-aware calibration framework for split-window algorithms
+- DOI：[10.1016/j.jag.2026.105707](https://doi.org/10.1016/j.jag.2026.105707)
+- 作者：Yuanliang Cheng; Zhao-Liang Li; Li Ni; José A. Sobrino; Xiujuan Li; Xingxing Zhang; Qiancheng Wei; Huanyu Zhang; Hua Wu
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 155｜From classification to quantification: Mapping the extent, percent cover and biomass of intertidal seagrass meadows in the Wadden Sea with Sentinel-2
+- 英文标题：From classification to quantification: Mapping the extent, percent cover and biomass of intertidal seagrass meadows in the Wadden Sea with Sentinel-2
+- DOI：[10.1016/j.jag.2026.105698](https://doi.org/10.1016/j.jag.2026.105698)
+- 作者：Eike M. Schütt; Marcel König; Tobias Dolch; Seyieleno C. Seleyi; Kerstin Stelzer; Natascha Oppelt
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜A comparative evaluation of methods for estimating the escape probability of red and far-red solar-induced chlorophyll fluorescence from canopy to leaf scale across different crop types
+- 英文标题：A comparative evaluation of methods for estimating the escape probability of red and far-red solar-induced chlorophyll fluorescence from canopy to leaf scale across different crop types
+- DOI：[10.1016/j.rse.2026.115804](https://doi.org/10.1016/j.rse.2026.115804)
+- 作者：Bastian Siegmann; Juliane Bendig; Katja Berger; David Herrera; Juan Manuel Romero; Christiaan van der Tol; Jochem Verrelst; Sebastian Wieneke; Lucas Wittstruck; Peiqi Yang; Yelu Zeng; Uwe Rascher
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Conflict-aware modality-reliability fusion with language priors for multimodal remote-sensing semantic segmentation
+- 英文标题：Conflict-aware modality-reliability fusion with language priors for multimodal remote-sensing semantic segmentation
+- DOI：[10.1016/j.isprsjprs.2026.11.046](https://doi.org/10.1016/j.isprsjprs.2026.11.046)
+- 作者：Yongqi Sun; Anzhu Yu; Chenguang Dai; Qi Dong; Yinhe Liu; Danyang Hong; Yanfei Zhong
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
