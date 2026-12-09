@@ -5096,7 +5096,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105715": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105715",
+      "title_en": "SOLAR: Shared low-rank adaptation of SAM2 for optical–SAR semantic segmentation",
+      "title_zh": "",
+      "authors": "Chenyang Zhu; Mingjie Li; Jierui Wang; Weina Zhang; Xiangli Nie",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2026-12",
+      "volume": "155",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105715",
+      "first_pushed_at": "2026-12-09",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115823": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115823",
+      "title_en": "Local-scale bias in global products of forest aboveground biomass related to structural diversity and stand density",
+      "title_zh": "",
+      "authors": "Dingjin Chu; Haoxuan Yang; Jennifer Costanza; Jia Yang; Bryan Murray; Jennie Mosely; Lu Zhai",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115823",
+      "first_pushed_at": "2026-12-09",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-08T09:45:16.803210+00:00"
+  "last_checked_at": "2026-12-09T09:32:59.141994+00:00"
 }

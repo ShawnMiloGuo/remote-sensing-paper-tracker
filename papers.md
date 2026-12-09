@@ -2536,3 +2536,21 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 155｜SOLAR: Shared low-rank adaptation of SAM2 for optical–SAR semantic segmentation
+- 英文标题：SOLAR: Shared low-rank adaptation of SAM2 for optical–SAR semantic segmentation
+- DOI：[10.1016/j.jag.2026.105715](https://doi.org/10.1016/j.jag.2026.105715)
+- 作者：Chenyang Zhu; Mingjie Li; Jierui Wang; Weina Zhang; Xiangli Nie
+- 卷期：Volume 155
+- 发表日期：2026-12
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Local-scale bias in global products of forest aboveground biomass related to structural diversity and stand density
+- 英文标题：Local-scale bias in global products of forest aboveground biomass related to structural diversity and stand density
+- DOI：[10.1016/j.rse.2026.115823](https://doi.org/10.1016/j.rse.2026.115823)
+- 作者：Dingjin Chu; Haoxuan Yang; Jennifer Costanza; Jia Yang; Bryan Murray; Jennie Mosely; Lu Zhai
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
