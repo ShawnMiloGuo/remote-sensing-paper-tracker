@@ -2554,3 +2554,66 @@
 - 发表日期：2027-03
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Mowing date estimation from Harmonized Landsat-Sentinel-2 time series in semi-arid temperate steppe using deep learning
+- 英文标题：Mowing date estimation from Harmonized Landsat-Sentinel-2 time series in semi-arid temperate steppe using deep learning
+- DOI：[10.1016/j.jag.2026.105694](https://doi.org/10.1016/j.jag.2026.105694)
+- 作者：Wei Lu; Yunfeng Hu; Batu Nacun
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI
+- 英文标题：Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI
+- DOI：[10.1016/j.jag.2026.105720](https://doi.org/10.1016/j.jag.2026.105720)
+- 作者：Yongheng Feng; Peng Luo; Chuan Chen; Qingyu Wang; Yeming Lao; Lingbo Liu; Tengfei Huang; Jiaying Xue; Liqiu Meng
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery
+- 英文标题：Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery
+- DOI：[10.1016/j.jag.2026.105711](https://doi.org/10.1016/j.jag.2026.105711)
+- 作者：Huaigang Huang; Ruisheng Wang; Kun Zhou; Jinpeng Lei; Zhentao Wu
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Clear-sky longwave radiation reveals pre-seismic thermal anomalies associated with the 2026 Venezuela earthquake doublet
+- 英文标题：Clear-sky longwave radiation reveals pre-seismic thermal anomalies associated with the 2026 Venezuela earthquake doublet
+- DOI：[10.1016/j.jag.2026.105725](https://doi.org/10.1016/j.jag.2026.105725)
+- 作者：Feng Jing; Da Li; Ramesh P Singh
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models
+- 英文标题：Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models
+- DOI：[10.1016/j.rse.2026.115809](https://doi.org/10.1016/j.rse.2026.115809)
+- 作者：Haoran Liu; Min Chen; Rong Li; Camille Abadie; Cédric Bacour; David R. Bowling; Natalie Douglas; Dalei Hao; Jennifer Johnson; Tomomichi Kato; Troy Magney; Fabienne Maignan; Tatsuya Miyauchi; Catherine Morfopoulos; Alexander J. Norton; Zoe Amie Pierrat; Tristan Quaife; Mingjie Shi; Zengjing Song; Bob Su; Yujie Wang; Mousong Wu; Xi Yang; Yelu Zeng; Yijian Zeng; Yongguang Zhang; Huajie Zhu; Nicholas C. Parazoo
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜SFRNet: A spatial-frequency refinement network for photovoltaic extraction from remote sensing imagery
+- 英文标题：SFRNet: A spatial-frequency refinement network for photovoltaic extraction from remote sensing imagery
+- DOI：[10.1016/j.isprsjprs.2026.12.013](https://doi.org/10.1016/j.isprsjprs.2026.12.013)
+- 作者：Hu Yang; Fengyu Chen; Yizhuo Meng; Xi Wang; Linguang Miao; Zhen Zhang; Wen Zhang; Linyi Li
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜An enhanced waveform decomposition method for small-footprint LiDAR based on feature modeling
+- 英文标题：An enhanced waveform decomposition method for small-footprint LiDAR based on feature modeling
+- DOI：[10.1016/j.isprsjprs.2026.11.050](https://doi.org/10.1016/j.isprsjprs.2026.11.050)
+- 作者：Hui Shao; Linlin Deng; Hui Dai; Yuwei Chen; Cheng Wang; Changhui Jiang; Manman Wang; Tao Hong; Xiao Yu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
