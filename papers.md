@@ -2617,3 +2617,48 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Natural helium prediction and regional exploration screening across the conterminous United States using public geoscience data
+- 英文标题：Natural helium prediction and regional exploration screening across the conterminous United States using public geoscience data
+- DOI：[10.1016/j.jag.2026.105722](https://doi.org/10.1016/j.jag.2026.105722)
+- 作者：Sungil Kim
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜UAV detection of complex interference using infrared DoFP imagery with Polar-Extract Attention Networks
+- 英文标题：UAV detection of complex interference using infrared DoFP imagery with Polar-Extract Attention Networks
+- DOI：[10.1016/j.isprsjprs.2026.11.044](https://doi.org/10.1016/j.isprsjprs.2026.11.044)
+- 作者：Xinbo Qiao; Weifeng Wang; Yongqiang Zhao; Nashwa El-Bendary; Mohamed Reda
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China
+- 英文标题：A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China
+- DOI：[10.1016/j.isprsjprs.2026.12.006](https://doi.org/10.1016/j.isprsjprs.2026.12.006)
+- 作者：Yueqi Wang; Yujue Wang; De Wang; Meng Gao; Dongyan Liu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Tracing the Great Wall from satellite imagery: A skeleton-guided dual-task framework for linear remains extraction
+- 英文标题：Tracing the Great Wall from satellite imagery: A skeleton-guided dual-task framework for linear remains extraction
+- DOI：[10.1016/j.isprsjprs.2026.11.049](https://doi.org/10.1016/j.isprsjprs.2026.11.049)
+- 作者：Jiazheng Jiang; Daoyuan Zheng; Shunli Wang; Mingyao Ai; Pengcheng Zhao; Zhipeng Chen; Qingwu Hu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field
+- 英文标题：Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field
+- DOI：[10.1016/j.isprsjprs.2026.12.004](https://doi.org/10.1016/j.isprsjprs.2026.12.004)
+- 作者：Zhipeng Luo; Jonathan Li; Yiping Chen; Pengxin Chen; Hongxin Yang; Zhehao Wang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
