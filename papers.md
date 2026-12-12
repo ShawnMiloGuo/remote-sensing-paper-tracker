@@ -2662,3 +2662,84 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor
+- 英文标题：Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor
+- DOI：[10.1016/j.jag.2026.105728](https://doi.org/10.1016/j.jag.2026.105728)
+- 作者：Chen Gong; Youhua Ran; Lin Liu
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types
+- 英文标题：Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types
+- DOI：[10.1016/j.jag.2026.105730](https://doi.org/10.1016/j.jag.2026.105730)
+- 作者：Bruno Rech; Cláudio Clemente Faria Barbosa; Astrid Bracher; Júlio César Pimenta dos Santos; Áurea Maria Ciotti
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence
+- 英文标题：Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence
+- DOI：[10.1016/j.jag.2026.105699](https://doi.org/10.1016/j.jag.2026.105699)
+- 作者：Mohammed Hajaldaw; Dainius Masiliūnas; Na Wang; Carlos Camino; Lammert Kooistra
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer
+- 英文标题：Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer
+- DOI：[10.1016/j.jag.2026.105729](https://doi.org/10.1016/j.jag.2026.105729)
+- 作者：Liwei Deng; Lu Wang; Zhufang Kuang
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Fractional water detection with VIIRS and deep learning to enhance global flood mapping
+- 英文标题：Fractional water detection with VIIRS and deep learning to enhance global flood mapping
+- DOI：[10.1016/j.rse.2026.115826](https://doi.org/10.1016/j.rse.2026.115826)
+- 作者：Alex Saunders; Jonathan Giezendanner; Beth Tellman; Dan Slayback; Frederick Policelli; Rui Zhang; Rohit Mukherjee
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜A vegetation-snow model to map meter-scale snow depth in interior Alaska
+- 英文标题：A vegetation-snow model to map meter-scale snow depth in interior Alaska
+- DOI：[10.1016/j.isprsjprs.2026.12.005](https://doi.org/10.1016/j.isprsjprs.2026.12.005)
+- 作者：Caiyun Zhang; Thomas A. Douglas; David Brodylo; Dragos A. Vas; Lauren Bosche
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Multi-modal building change detection for large-scale small changes: Benchmark and baseline
+- 英文标题：Multi-modal building change detection for large-scale small changes: Benchmark and baseline
+- DOI：[10.1016/j.isprsjprs.2026.11.052](https://doi.org/10.1016/j.isprsjprs.2026.11.052)
+- 作者：Ye Wang; Wei Lu; Zhihui You; Keyan Chen; Tongfei Liu; Kaiyu Li; Hongruixuan Chen; Qingling Shu; Feifei Sang; Sibao Chen
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping
+- 英文标题：From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping
+- DOI：[10.1016/j.isprsjprs.2026.12.012](https://doi.org/10.1016/j.isprsjprs.2026.12.012)
+- 作者：Xinyu Zhang; Qiong Hu; Zhiwen Cai; Juan Carlos Laso Bayas; Jingya Yang; Haodong Wei; Jieyang Tan; Zicheng Liu; Minli Xu; Qian Song; Liangzhi You; Baodong Xu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery
+- 英文标题：PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery
+- DOI：[10.1016/j.isprsjprs.2026.11.043](https://doi.org/10.1016/j.isprsjprs.2026.11.043)
+- 作者：Yidan Zhang; Tianqi Wang; Yingchao Feng; Xianghao Zhang; Wenhui Diao; Ning Li; Yu Liu; Chi Zhang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
