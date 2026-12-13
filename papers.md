@@ -2743,3 +2743,12 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications
+- 英文标题：Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications
+- DOI：[10.1016/j.rse.2026.115825](https://doi.org/10.1016/j.rse.2026.115825)
+- 作者：Bo-Hui Tang; Huanyu Zhang; Yun Jiang; Zhiwei He; Yingyun Li; Wei Fu; Lijia Cheng; Menglin Si
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
