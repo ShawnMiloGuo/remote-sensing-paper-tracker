@@ -5528,7 +5528,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105719": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105719",
+      "title_en": "Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis",
+      "title_zh": "",
+      "authors": "Bruno K. Cardenas Morales; Saríah Fanny Oré Gálvez; Walter V. Castro Aponte; Rubén Ñaupari Molina; Solón Dante Carhuallanqui Ibarra; Crispin H.W. Barnes; Juan Carlos Terres León; Diego Fernando Ducart; Henry Sanchez Cornejo; Luis De Los Santos Valladares",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "156",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105719",
+      "first_pushed_at": "2026-12-14",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.009": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.009",
+      "title_en": "A topology-aware detection framework for accuracy-anomalous images in satellite image blocks",
+      "title_zh": "",
+      "authors": "Yan Zhao; Yingdong Pi; Mi Wang; Deren Li; Haiming Zhang; Xin Li",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.009",
+      "first_pushed_at": "2026-12-14",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-13T11:36:13.762439+00:00"
+  "last_checked_at": "2026-12-14T12:21:59.035021+00:00"
 }

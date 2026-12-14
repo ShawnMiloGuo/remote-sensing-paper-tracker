@@ -2752,3 +2752,21 @@
 - 发表日期：2027-03
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis
+- 英文标题：Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis
+- DOI：[10.1016/j.jag.2026.105719](https://doi.org/10.1016/j.jag.2026.105719)
+- 作者：Bruno K. Cardenas Morales; Saríah Fanny Oré Gálvez; Walter V. Castro Aponte; Rubén Ñaupari Molina; Solón Dante Carhuallanqui Ibarra; Crispin H.W. Barnes; Juan Carlos Terres León; Diego Fernando Ducart; Henry Sanchez Cornejo; Luis De Los Santos Valladares
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜A topology-aware detection framework for accuracy-anomalous images in satellite image blocks
+- 英文标题：A topology-aware detection framework for accuracy-anomalous images in satellite image blocks
+- DOI：[10.1016/j.isprsjprs.2026.12.009](https://doi.org/10.1016/j.isprsjprs.2026.12.009)
+- 作者：Yan Zhao; Yingdong Pi; Mi Wang; Deren Li; Haiming Zhang; Xin Li
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
