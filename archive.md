@@ -559,3 +559,21 @@
 - 作者单位：作者单位暂未获取
 - 发表日期：2027-01
 - 已读标记日期：2026-11-16
+
+## 安第斯山脉干旱森林中隐蔽的植被退化与半年周期差异缩小：斑块尺度分析
+- 英文标题：Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis
+- 期刊：JAG
+- DOI：[10.1016/j.jag.2026.105719](https://doi.org/10.1016/j.jag.2026.105719)
+- 作者：Bruno K. Cardenas Morales; Saríah Fanny Oré Gálvez; Walter V. Castro Aponte; Rubén Ñaupari Molina; Solón Dante Carhuallanqui Ibarra; Crispin H.W. Barnes; Juan Carlos Terres León; Diego Fernando Ducart; Henry Sanchez Cornejo; Luis De Los Santos Valladares
+- 作者单位：作者单位暂未获取
+- 发表日期：2027-02（卷期信息，非确切在线发表日）
+- 已读标记日期：2026-12-16
+
+## 面向卫星影像区域网中精度异常影像的拓扑感知检测框架
+- 英文标题：A topology-aware detection framework for accuracy-anomalous images in satellite image blocks
+- 期刊：ISPRS JPRS
+- DOI：[10.1016/j.isprsjprs.2026.12.009](https://doi.org/10.1016/j.isprsjprs.2026.12.009)
+- 作者：Yan Zhao; Yingdong Pi; Mi Wang; Deren Li; Haiming Zhang; Xin Li
+- 作者单位：作者单位暂未获取
+- 发表日期：2027-02（卷期信息，非确切在线发表日）
+- 已读标记日期：2026-12-16
