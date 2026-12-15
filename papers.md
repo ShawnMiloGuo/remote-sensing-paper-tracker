@@ -2770,3 +2770,93 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜Nationwide sub-metre urban tree canopy mapping across 340 Chinese cities with iterative pseudo-label rectification
+- 英文标题：Nationwide sub-metre urban tree canopy mapping across 340 Chinese cities with iterative pseudo-label rectification
+- DOI：[10.1016/j.rse.2026.115822](https://doi.org/10.1016/j.rse.2026.115822)
+- 作者：Zeqing Wang; Yongqing Bai; Yulong Ding; Yixiang Li; Zhaoming Wu; Feng Zhao; Baipeng Li; Xuan Yang; Xiaoyi Wang; Caixia Liu; Zhengchao Chen
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Quantifying morphology-associated building-shade surface thermal contrasts across 430 cities worldwide
+- 英文标题：Quantifying morphology-associated building-shade surface thermal contrasts across 430 cities worldwide
+- DOI：[10.1016/j.rse.2026.115827](https://doi.org/10.1016/j.rse.2026.115827)
+- 作者：Yixuan Wang; Xuecao Li; Hantian Wu; Mengqing Geng; Bingfang Wu
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Hydrologically structured GNSS–GRACE inversion for spatially refined terrestrial water storage and drought characterization across China's major river basins
+- 英文标题：Hydrologically structured GNSS–GRACE inversion for spatially refined terrestrial water storage and drought characterization across China's major river basins
+- DOI：[10.1016/j.rse.2026.115828](https://doi.org/10.1016/j.rse.2026.115828)
+- 作者：Hai Zhu; Kejie Chen; Wenfeng Cui; Junguo Liu; Qingfeng Hu; Long Sun; Min Li; Yidong Lou; Xiaolei Wang; Chuang Shi
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜PARTS-aircraft and PARTS-Net: A part-annotated dataset and part-aware framework for fine-grained aircraft classification in high-resolution satellite imagery
+- 英文标题：PARTS-aircraft and PARTS-Net: A part-annotated dataset and part-aware framework for fine-grained aircraft classification in high-resolution satellite imagery
+- DOI：[10.1016/j.isprsjprs.2026.11.048](https://doi.org/10.1016/j.isprsjprs.2026.11.048)
+- 作者：Jianxing Yang; Jinnan Gong; Shuyi Feng; Songfeng Deng; Hengxiang He; Xuan Wang; Yi Gong; Tianjun Shi
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands
+- 英文标题：From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands
+- DOI：[10.1016/j.isprsjprs.2026.12.014](https://doi.org/10.1016/j.isprsjprs.2026.12.014)
+- 作者：Arnon Karnieli; Jin Chen; Stefanie Herrmann; Fujiang Ji; Eugene Marais; Juan Francisco Martinez-Sanchez; Klil Noy; Natalya Panov; Emilio Rodríguez-Caballero; Micha Silver; Sasha C. Reed; William K. Smith; Miguel Villarreal; Bettina Weber; Eli Zaady
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments
+- 英文标题：Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments
+- DOI：[10.1016/j.isprsjprs.2026.11.045](https://doi.org/10.1016/j.isprsjprs.2026.11.045)
+- 作者：Xingyu Shao; Zhiqiang Yan; Liangzheng Sun; Mengfan He; Chao Chen; Jinhui Zhang; Chunyu Li; Ziyang Meng
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Multimodal fusion of SAR imagery and radio frequency kinematics: a Bayesian framework for robust vessel-iceberg discrimination
+- 英文标题：Multimodal fusion of SAR imagery and radio frequency kinematics: a Bayesian framework for robust vessel-iceberg discrimination
+- DOI：[10.1016/j.isprsjprs.2026.12.029](https://doi.org/10.1016/j.isprsjprs.2026.12.029)
+- 作者：Kevin Wells; Vasit Sagan; Felipe A. Lopes; Bishal Roy
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching
+- 英文标题：Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching
+- DOI：[10.1016/j.isprsjprs.2026.12.007](https://doi.org/10.1016/j.isprsjprs.2026.12.007)
+- 作者：Wei Ma; Long Chen; Jianping Pan; Liang Ge; Qingquan Li
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings
+- 英文标题：High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings
+- DOI：[10.1016/j.isprsjprs.2026.11.051](https://doi.org/10.1016/j.isprsjprs.2026.11.051)
+- 作者：Jimin Hwang; Hunsoo Song
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜A multi-parameter collaborative sampling framework for representative ground observations at satellite pixel scales
+- 英文标题：A multi-parameter collaborative sampling framework for representative ground observations at satellite pixel scales
+- DOI：[10.1016/j.isprsjprs.2026.12.023](https://doi.org/10.1016/j.isprsjprs.2026.12.023)
+- 作者：Xiaodan Wu; Xianglei Du; Jian Zhao; Jianguang Wen; Qicheng Zeng; Yukun Li; Gaofei Yin; Xiaojun Li; Qing Xiao
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
