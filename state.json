@@ -5744,7 +5744,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105724": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105724",
+      "title_en": "Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages",
+      "title_zh": "",
+      "authors": "Mamta Kumari; Abhishek Chakraborty; Rajyasri Adhikari; Karun Kumar Choudhary; Ramkrushna Gandhiji Idapuganti; Ashutosh Panda; Gowtham S; Parichay S. Raju; V.M. Chowdary; Prakash Chauhan",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "156",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105724",
+      "first_pushed_at": "2026-12-16",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115824": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115824",
+      "title_en": "Mapping within-crown orchard leaf chlorophyll content from UAV hyperspectral imagery: a lab-to-UAV transfer framework combining spectral invariants and physical/empirical models",
+      "title_zh": "",
+      "authors": "Nathan Sikora; Sylvain Jay; Karine Adeline",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115824",
+      "first_pushed_at": "2026-12-16",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-15T18:14:19.431033+00:00"
+  "last_checked_at": "2026-12-16T10:57:19.924493+00:00"
 }

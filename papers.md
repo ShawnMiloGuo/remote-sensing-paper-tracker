@@ -2860,3 +2860,21 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages
+- 英文标题：Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages
+- DOI：[10.1016/j.jag.2026.105724](https://doi.org/10.1016/j.jag.2026.105724)
+- 作者：Mamta Kumari; Abhishek Chakraborty; Rajyasri Adhikari; Karun Kumar Choudhary; Ramkrushna Gandhiji Idapuganti; Ashutosh Panda; Gowtham S; Parichay S. Raju; V.M. Chowdary; Prakash Chauhan
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Mapping within-crown orchard leaf chlorophyll content from UAV hyperspectral imagery: a lab-to-UAV transfer framework combining spectral invariants and physical/empirical models
+- 英文标题：Mapping within-crown orchard leaf chlorophyll content from UAV hyperspectral imagery: a lab-to-UAV transfer framework combining spectral invariants and physical/empirical models
+- DOI：[10.1016/j.rse.2026.115824](https://doi.org/10.1016/j.rse.2026.115824)
+- 作者：Nathan Sikora; Sylvain Jay; Karine Adeline
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
