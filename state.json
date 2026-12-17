@@ -5780,7 +5780,61 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105723": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105723",
+      "title_en": "GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a vistula river case study",
+      "title_zh": "",
+      "authors": "Dariusz Popielarczyk; Marian Marschalko; Tomasz Templin; Jan Kubáč; Tomasz Kozakiewicz",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "156",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105723",
+      "first_pushed_at": "2026-12-17",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.028": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.028",
+      "title_en": "RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement",
+      "title_zh": "",
+      "authors": "Ao Zheng; Fanyi Meng; Wenyu Jiang; Xinyue Ruan; Di Wu; Song Zhu; Yuansheng Hua; Jiasong Zhu; Yi-Qing Ni",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.028",
+      "first_pushed_at": "2026-12-17",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.008": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.008",
+      "title_en": "Spectral–spatial distillation for lightweight SAR object detection",
+      "title_zh": "",
+      "authors": "Xueyi Wang; Wenjia Xu; Guangzuo Li; Yirong Wu",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.008",
+      "first_pushed_at": "2026-12-17",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-16T10:57:19.924493+00:00"
+  "last_checked_at": "2026-12-17T04:36:37.671828+00:00"
 }

@@ -2878,3 +2878,30 @@
 - 发表日期：2027-03
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a vistula river case study
+- 英文标题：GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a vistula river case study
+- DOI：[10.1016/j.jag.2026.105723](https://doi.org/10.1016/j.jag.2026.105723)
+- 作者：Dariusz Popielarczyk; Marian Marschalko; Tomasz Templin; Jan Kubáč; Tomasz Kozakiewicz
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement
+- 英文标题：RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement
+- DOI：[10.1016/j.isprsjprs.2026.12.028](https://doi.org/10.1016/j.isprsjprs.2026.12.028)
+- 作者：Ao Zheng; Fanyi Meng; Wenyu Jiang; Xinyue Ruan; Di Wu; Song Zhu; Yuansheng Hua; Jiasong Zhu; Yi-Qing Ni
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Spectral–spatial distillation for lightweight SAR object detection
+- 英文标题：Spectral–spatial distillation for lightweight SAR object detection
+- DOI：[10.1016/j.isprsjprs.2026.12.008](https://doi.org/10.1016/j.isprsjprs.2026.12.008)
+- 作者：Xueyi Wang; Wenjia Xu; Guangzuo Li; Yirong Wu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
