@@ -2905,3 +2905,66 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜A real-time GNSS-IR framework for coastal sea level retrieval using streaming observations
+- 英文标题：A real-time GNSS-IR framework for coastal sea level retrieval using streaming observations
+- DOI：[10.1016/j.jag.2026.105739](https://doi.org/10.1016/j.jag.2026.105739)
+- 作者：Xintai Yuan; Shengping He; Andreas Brack; Benjamin Männel; Kristine M. Larson; Zohreh Adavi; Jens Wickert
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜A novel square-expansion labeling method for arctic sea fog detection from satellite imagery
+- 英文标题：A novel square-expansion labeling method for arctic sea fog detection from satellite imagery
+- DOI：[10.1016/j.jag.2026.105738](https://doi.org/10.1016/j.jag.2026.105738)
+- 作者：Ruyun Niu; Jörg Bendix; Yuqin Fu; Xiaoyu Wang; Ge Liu; Li Yi
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Comparison of hydraulic water flow modelling in floodplains using LiDAR data and GNSS-NRTK locally accuracy-improved data: A case study
+- 英文标题：Comparison of hydraulic water flow modelling in floodplains using LiDAR data and GNSS-NRTK locally accuracy-improved data: A case study
+- DOI：[10.1016/j.jag.2026.105735](https://doi.org/10.1016/j.jag.2026.105735)
+- 作者：Ondřej Vystavěl; Ladislav Bárta; Aleš Dráb; Jiří Skokan
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Automated wetland mapping in the Kyiv region for two multiyear periods (1986–1991 and 2021–2025): A Spatial–Spectral label migration Strategy using Landsat data
+- 英文标题：Automated wetland mapping in the Kyiv region for two multiyear periods (1986–1991 and 2021–2025): A Spatial–Spectral label migration Strategy using Landsat data
+- DOI：[10.1016/j.jag.2026.105737](https://doi.org/10.1016/j.jag.2026.105737)
+- 作者：Vadym Belenok; Tamara Dudar; Liliia Hebryn-Baidy
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Cross-scale YOLO for detecting sinkhole-related deformation in wrapped InSAR interferograms along the Dead Sea
+- 英文标题：Cross-scale YOLO for detecting sinkhole-related deformation in wrapped InSAR interferograms along the Dead Sea
+- DOI：[10.1016/j.rse.2026.115837](https://doi.org/10.1016/j.rse.2026.115837)
+- 作者：Lingjie Zhu; Wenbin Xu; Lei Xie; Tianbao Huo; Kun Jiang; Jinheng Liu; Ran Novitsky Nof
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜UCI-SfM: Unified camera-IMU spatio-temporal calibration with hierarchical movable marker Structure from Motion
+- 英文标题：UCI-SfM: Unified camera-IMU spatio-temporal calibration with hierarchical movable marker Structure from Motion
+- DOI：[10.1016/j.isprsjprs.2026.12.001](https://doi.org/10.1016/j.isprsjprs.2026.12.001)
+- 作者：Pengwei Zhou; Hongche Yin; Jian Li; Guozheng Xu; Li Li; Jian Yao; Changfeng Liu; Zuoqin Shi
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across diverse forest stands
+- 英文标题：Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across diverse forest stands
+- DOI：[10.1016/j.isprsjprs.2026.12.002](https://doi.org/10.1016/j.isprsjprs.2026.12.002)
+- 作者：Xijian Fan; Zaorui Song; Yu Sheng; Qiaolin Ye; Liyong Fu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
