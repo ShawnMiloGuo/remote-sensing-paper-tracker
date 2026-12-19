@@ -2968,3 +2968,57 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering
+- 英文标题：Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering
+- DOI：[10.1016/j.jag.2026.105727](https://doi.org/10.1016/j.jag.2026.105727)
+- 作者：Abdalraheem Ijjeh; José Ramiro Martínez-de Dios; Anibal Ollero
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support
+- 英文标题：Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support
+- DOI：[10.1016/j.jag.2026.105721](https://doi.org/10.1016/j.jag.2026.105721)
+- 作者：Jose Tupayachi; Haowen Xu; Xiao-Ying Yu
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh
+- 英文标题：Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh
+- DOI：[10.1016/j.jag.2026.105736](https://doi.org/10.1016/j.jag.2026.105736)
+- 作者：Md. Sabbir Islam; Md Rahedul Islam
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Evaluating single- and multi-step upscaling strategies for wall-to-wall aboveground carbon mapping in the Brazilian Cerrado from multi-source remote sensing data
+- 英文标题：Evaluating single- and multi-step upscaling strategies for wall-to-wall aboveground carbon mapping in the Brazilian Cerrado from multi-source remote sensing data
+- DOI：[10.1016/j.rse.2026.115834](https://doi.org/10.1016/j.rse.2026.115834)
+- 作者：Fabiano Rodrigues Pereira; Ana Paula Dalla Corte; Denis Valle; Cesar Alvites; Thaís Chaves Almeida; Andrew Hudak; Inacio Thomaz Bueno; Eben North Broadbent; Carine Klauberg; Caio Hamamura; José Augusto Spiazzi Favarin; Lucas Bielak Rezende; Gabriel Máximo Da Silva; Rodrigo Vieira Leite; Angelica Maria Almeyda Zambrano; Rafael Izbicki; Carlos Alberto Silva
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Detecting canopy and sub-canopy snow in forests with satellite LiDAR: benchmarking against high-resolution optical algorithms
+- 英文标题：Detecting canopy and sub-canopy snow in forests with satellite LiDAR: benchmarking against high-resolution optical algorithms
+- DOI：[10.1016/j.rse.2026.115835](https://doi.org/10.1016/j.rse.2026.115835)
+- 作者：Thomas Laraia; Steven Hancock; Richard Essery; Amy Neuenschwander; Andrew N. Ross
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Retrieval of total photosynthetic area index of oilseed rape by coupling the microwave scattering mechanism of vertically stratified canopy with machine learning
+- 英文标题：Retrieval of total photosynthetic area index of oilseed rape by coupling the microwave scattering mechanism of vertically stratified canopy with machine learning
+- DOI：[10.1016/j.isprsjprs.2026.12.010](https://doi.org/10.1016/j.isprsjprs.2026.12.010)
+- 作者：Rongkun Zhao; Shangrong Wu; Xuexiao Wu; Yongli Guo; Qinghua Xie; Hongtao Shi; Jin Chen; Peng Yang; Huajun Tang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
