@@ -6068,7 +6068,61 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115831": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115831",
+      "title_en": "A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change",
+      "title_zh": "",
+      "authors": "Laifu Zhang; Sensen Wu; Peng Fu; Haiping Xia; Yiming Yan; Fei Xu; Haoyu Jing; Jinling Quan; Huanfeng Shen; Bo Huang; Zhenhong Du",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115831",
+      "first_pushed_at": "2026-12-20",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.016": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.016",
+      "title_en": "A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection",
+      "title_zh": "",
+      "authors": "Mengjun Miao; Heming Huang",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.016",
+      "first_pushed_at": "2026-12-20",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.031": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.031",
+      "title_en": "LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images",
+      "title_zh": "",
+      "authors": "Kedi Fang; Yubing Wang; Min Wang; Huaqi Gu; Yuan Zhang; Hai Liu",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.031",
+      "first_pushed_at": "2026-12-20",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-19T03:48:53.178521+00:00"
+  "last_checked_at": "2026-12-20T03:36:12.050376+00:00"
 }

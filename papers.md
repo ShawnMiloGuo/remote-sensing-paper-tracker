@@ -3022,3 +3022,30 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change
+- 英文标题：A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change
+- DOI：[10.1016/j.rse.2026.115831](https://doi.org/10.1016/j.rse.2026.115831)
+- 作者：Laifu Zhang; Sensen Wu; Peng Fu; Haiping Xia; Yiming Yan; Fei Xu; Haoyu Jing; Jinling Quan; Huanfeng Shen; Bo Huang; Zhenhong Du
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection
+- 英文标题：A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection
+- DOI：[10.1016/j.isprsjprs.2026.12.016](https://doi.org/10.1016/j.isprsjprs.2026.12.016)
+- 作者：Mengjun Miao; Heming Huang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images
+- 英文标题：LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images
+- DOI：[10.1016/j.isprsjprs.2026.12.031](https://doi.org/10.1016/j.isprsjprs.2026.12.031)
+- 作者：Kedi Fang; Yubing Wang; Min Wang; Huaqi Gu; Yuan Zhang; Hai Liu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
