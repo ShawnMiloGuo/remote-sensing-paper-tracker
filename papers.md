@@ -3049,3 +3049,48 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜Improving near-real-time global snow depth retrieval from AMSR2 data using Machine Learning and Explainable AI
+- 英文标题：Improving near-real-time global snow depth retrieval from AMSR2 data using Machine Learning and Explainable AI
+- DOI：[10.1016/j.rse.2026.115817](https://doi.org/10.1016/j.rse.2026.115817)
+- 作者：Kehan Yang; Sujay V. Kumar; Goutam Konapala; Justin M. Pflug; Carrie M. Vuyovich; Ehsan Jalilvand; Yeosang Yoon; Jerry W. Wegiel
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜DeblurSplats: Locally adaptive 3D Gaussian Splatting for camera motion deblurring
+- 英文标题：DeblurSplats: Locally adaptive 3D Gaussian Splatting for camera motion deblurring
+- DOI：[10.1016/j.isprsjprs.2026.12.033](https://doi.org/10.1016/j.isprsjprs.2026.12.033)
+- 作者：Haibing Liu; Qingsong Yan; Yulong Chen; Shihan Chen; Wubiao Huang; Huchen Li; Zizhen Chen; Fei Deng
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜A multi-source framework for vessel trajectory prediction with AIS and SAR via prior-guided bridging and iTransformer-based multi-feature learning
+- 英文标题：A multi-source framework for vessel trajectory prediction with AIS and SAR via prior-guided bridging and iTransformer-based multi-feature learning
+- DOI：[10.1016/j.isprsjprs.2026.12.025](https://doi.org/10.1016/j.isprsjprs.2026.12.025)
+- 作者：Haochuan Wang; Wei Yang; Hongcheng Zeng; Xiaoyu Song; Bing Sun; YaMin Wang; Guanhe Lin; Yongchen Pan; Jie Chen
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies
+- 英文标题：Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies
+- DOI：[10.1016/j.isprsjprs.2026.12.015](https://doi.org/10.1016/j.isprsjprs.2026.12.015)
+- 作者：Julia Anna Leonardi; Alberto Vavassori; Valerio Marsocci; Maria Antonia Brovelli
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting
+- 英文标题：SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting
+- DOI：[10.1016/j.isprsjprs.2026.11.053](https://doi.org/10.1016/j.isprsjprs.2026.11.053)
+- 作者：Jiyong Kim; Shuang Song; Rongjun Qin
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

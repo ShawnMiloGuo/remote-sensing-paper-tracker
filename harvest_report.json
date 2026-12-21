@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-20T03:36:12.050376+00:00",
+  "run_at": "2026-12-21T03:53:43.166961+00:00",
   "journals": {
     "JAG": {
       "rss_entries": 65,
@@ -15,7 +15,7 @@
     "RSE": {
       "rss_entries": 56,
       "rss_dois": 0,
-      "crossref_records": 17,
+      "crossref_records": 18,
       "target_volume": "350",
       "target_issue": null,
       "issue_completeness_verified": false,
@@ -24,13 +24,13 @@
       "rss_dois_not_in_volume": 0
     },
     "ISPRS JPRS": {
-      "rss_entries": 80,
+      "rss_entries": 83,
       "rss_dois": 0,
-      "crossref_records": 33,
+      "crossref_records": 37,
       "target_volume": "244",
       "target_issue": null,
       "issue_completeness_verified": false,
-      "new_records": 2,
+      "new_records": 4,
       "errors": [],
       "rss_dois_not_in_volume": 0
     },
