@@ -3094,3 +3094,57 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Asymmetric visual perception and image-conditioned semantic prompting for tiny object detection in low-altitude aerial imagery
+- 英文标题：Asymmetric visual perception and image-conditioned semantic prompting for tiny object detection in low-altitude aerial imagery
+- DOI：[10.1016/j.jag.2026.105733](https://doi.org/10.1016/j.jag.2026.105733)
+- 作者：Jing Ling; Tuo Li; Changhai Qu; Zhaowu Wang; Guanyang Chen; Xiaojun Yang; Hongsheng Zhang
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Predicting urban tree carbon storage by coupling tree canopy change with active/passive remote sensing
+- 英文标题：Predicting urban tree carbon storage by coupling tree canopy change with active/passive remote sensing
+- DOI：[10.1016/j.jag.2026.105741](https://doi.org/10.1016/j.jag.2026.105741)
+- 作者：Yiduo He; Qingwei Zhuang; Jinlong Chen; Zhenfeng Shao; Deren Li; Jiahui Chang
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Imaging spectroscopy of optically complex waters: Retrieving UV–visible optical properties for aquatic photon-budget applications
+- 英文标题：Imaging spectroscopy of optically complex waters: Retrieving UV–visible optical properties for aquatic photon-budget applications
+- DOI：[10.1016/j.rse.2026.115833](https://doi.org/10.1016/j.rse.2026.115833)
+- 作者：Pauline L. Martinot; Joshua P. Harringmeyer; Xiaohui Zhu; Nilotpal Ghosh; Marc Simard; Steven E. Lohrenz; Cédric G. Fichot
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Physics-inspired attention for urban land surface temperature prediction from aerial imagery
+- 英文标题：Physics-inspired attention for urban land surface temperature prediction from aerial imagery
+- DOI：[10.1016/j.rse.2026.115830](https://doi.org/10.1016/j.rse.2026.115830)
+- 作者：Abdulrazzaq Shaamala; Tan Yigitcanlar; Clinton Fookes; Kien Nguyen Thanh
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜High-resolution global coastal sea surface salinity estimation using a knowledge-transfer Transformer: Bridging polar-orbiting and geostationary satellite observations
+- 英文标题：High-resolution global coastal sea surface salinity estimation using a knowledge-transfer Transformer: Bridging polar-orbiting and geostationary satellite observations
+- DOI：[10.1016/j.rse.2026.115832](https://doi.org/10.1016/j.rse.2026.115832)
+- 作者：So-Hyun Kim; Sihun Jung; Eunna Jang; Jungho Im
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Building transferable spectral libraries for coral reef benthic habitat mapping: Equipment and geographic considerations
+- 英文标题：Building transferable spectral libraries for coral reef benthic habitat mapping: Equipment and geographic considerations
+- DOI：[10.1016/j.isprsjprs.2026.12.035](https://doi.org/10.1016/j.isprsjprs.2026.12.035)
+- 作者：Joanna N. Smart; Gillian S.L. Rowan; Mitch Lyons; Stuart Phinn; Chris Roelfsema
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
