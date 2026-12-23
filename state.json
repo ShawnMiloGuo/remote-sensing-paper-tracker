@@ -6320,7 +6320,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115836": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115836",
+      "title_en": "Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events",
+      "title_zh": "",
+      "authors": "Venkatesh Kolluru; Rajat Shinde; Abdelhak Marouane; Caden Helbling; Deepak Shah; Othneil Drew; Iksha Gurung; Manil Maskey; Rahul Ramachandran",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115836",
+      "first_pushed_at": "2026-12-23",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.040": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.040",
+      "title_en": "High-resolution soil organic matter mapping enabled by temporal–spatial–spectral features and super-resolution fusion",
+      "title_zh": "",
+      "authors": "Xingnan Liu; Mingchang Wang; Yilin Bao; Shuangbing Liu; Ziwei Liu; Liheng Liang; Hongchao Fan",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.040",
+      "first_pushed_at": "2026-12-23",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-22T05:29:27.375607+00:00"
+  "last_checked_at": "2026-12-23T04:44:05.907093+00:00"
 }

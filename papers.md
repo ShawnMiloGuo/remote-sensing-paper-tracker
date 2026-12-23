@@ -3148,3 +3148,21 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events
+- 英文标题：Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events
+- DOI：[10.1016/j.rse.2026.115836](https://doi.org/10.1016/j.rse.2026.115836)
+- 作者：Venkatesh Kolluru; Rajat Shinde; Abdelhak Marouane; Caden Helbling; Deepak Shah; Othneil Drew; Iksha Gurung; Manil Maskey; Rahul Ramachandran
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜High-resolution soil organic matter mapping enabled by temporal–spatial–spectral features and super-resolution fusion
+- 英文标题：High-resolution soil organic matter mapping enabled by temporal–spatial–spectral features and super-resolution fusion
+- DOI：[10.1016/j.isprsjprs.2026.12.040](https://doi.org/10.1016/j.isprsjprs.2026.12.040)
+- 作者：Xingnan Liu; Mingchang Wang; Yilin Bao; Shuangbing Liu; Ziwei Liu; Liheng Liang; Hongchao Fan
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
