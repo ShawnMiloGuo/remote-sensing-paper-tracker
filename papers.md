@@ -3166,3 +3166,57 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜ARC-Net: Adaptive multi-reference change learning for flood inundation mapping from SWOT observations
+- 英文标题：ARC-Net: Adaptive multi-reference change learning for flood inundation mapping from SWOT observations
+- DOI：[10.1016/j.jag.2026.105726](https://doi.org/10.1016/j.jag.2026.105726)
+- 作者：Yixuan Li; Yunhua Zhang; Dong Li
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Satellite remote sensing of phytoplankton bloom phenology: From seasonal timing to a sentinel of ocean change
+- 英文标题：Satellite remote sensing of phytoplankton bloom phenology: From seasonal timing to a sentinel of ocean change
+- DOI：[10.1016/j.jag.2026.105742](https://doi.org/10.1016/j.jag.2026.105742)
+- 作者：Zhenhua Zhang; Siqi Zhang; Peng Chen; Yunzhou Li; Delu Pan
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜S2AM-Net: Structure-semantic SAM-guided Network for few-shot segmentation in mining areas
+- 英文标题：S2AM-Net: Structure-semantic SAM-guided Network for few-shot segmentation in mining areas
+- DOI：[10.1016/j.isprsjprs.2026.12.021](https://doi.org/10.1016/j.isprsjprs.2026.12.021)
+- 作者：Quan Cui; Longzhou Hu; Yan Zhou; Gaodian Zhou; Jianxun Li
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜S4ECA: Semantic-driven Scale and Spatial Selection for Efficient Cross-modal Alignment in Referring Remote Sensing Image Segmentation
+- 英文标题：S4ECA: Semantic-driven Scale and Spatial Selection for Efficient Cross-modal Alignment in Referring Remote Sensing Image Segmentation
+- DOI：[10.1016/j.isprsjprs.2026.12.018](https://doi.org/10.1016/j.isprsjprs.2026.12.018)
+- 作者：Kun Li; Shengxi Gui; Francesco Nex; Michael Ying Yang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation
+- 英文标题：Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation
+- DOI：[10.1016/j.isprsjprs.2026.12.011](https://doi.org/10.1016/j.isprsjprs.2026.12.011)
+- 作者：Inshu Chauhan; Mohammad Hassan Vali; Olli Seppänen
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜MoIL: Modality-balanced imitation learning for multisource remote sensing image classification
+- 英文标题：MoIL: Modality-balanced imitation learning for multisource remote sensing image classification
+- DOI：[10.1016/j.isprsjprs.2026.12.026](https://doi.org/10.1016/j.isprsjprs.2026.12.026)
+- 作者：Hao Liu; Yongjie Zheng; Yuhan Kang; Mingyang Zhang; Maoguo Gong; Lorenzo Bruzzone
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
