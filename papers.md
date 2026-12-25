@@ -3220,3 +3220,30 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis
+- 英文标题：Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis
+- DOI：[10.1016/j.jag.2026.105744](https://doi.org/10.1016/j.jag.2026.105744)
+- 作者：Yelong Zhao; Hongzhong Li; Chunying Ren; Deepakrishna Somasundaram; Zongming Wang; Mingming Jia; Linan Guo; Wenjie Yin; Longlong Zhao; Xiaoli Li; Hongkun Zhu; Ruiyang Gao
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation
+- 英文标题：Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation
+- DOI：[10.1016/j.jag.2026.105743](https://doi.org/10.1016/j.jag.2026.105743)
+- 作者：Xinquan Liu; Zhengbao Sun; Ronghua Zhong; Qi Yi; Qi Song; Shuai Wang; Qigeng Luo
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications
+- 英文标题：Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications
+- DOI：[10.1016/j.isprsjprs.2026.12.020](https://doi.org/10.1016/j.isprsjprs.2026.12.020)
+- 作者：Felix Rocco Matzke; Anette Eltner
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
