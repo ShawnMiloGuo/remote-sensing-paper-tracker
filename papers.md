@@ -3247,3 +3247,21 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery
+- 英文标题：Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery
+- DOI：[10.1016/j.rse.2026.115841](https://doi.org/10.1016/j.rse.2026.115841)
+- 作者：Zhixiong Tan; Jiahao Wu; Qingyan Meng; Linlin Zhang; Alimujiang Kasimu; Siwaner Wang; Qinglin Tao; Qikang Zhao
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜CAFI: Counterfactual alignment and front-door intervention training for deconfounded interpretable referring remote sensing image segmentation
+- 英文标题：CAFI: Counterfactual alignment and front-door intervention training for deconfounded interpretable referring remote sensing image segmentation
+- DOI：[10.1016/j.isprsjprs.2026.12.030](https://doi.org/10.1016/j.isprsjprs.2026.12.030)
+- 作者：Kui Xiang; Zhihao Xi; Yu Meng; Jiansheng Chen; Yupeng Deng; Zhenbo Du; Diyou Liu; Jingbo Chen
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

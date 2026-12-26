@@ -6518,7 +6518,43 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115841": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115841",
+      "title_en": "Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery",
+      "title_zh": "",
+      "authors": "Zhixiong Tan; Jiahao Wu; Qingyan Meng; Linlin Zhang; Alimujiang Kasimu; Siwaner Wang; Qinglin Tao; Qikang Zhao",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115841",
+      "first_pushed_at": "2026-12-26",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.030": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.030",
+      "title_en": "CAFI: Counterfactual alignment and front-door intervention training for deconfounded interpretable referring remote sensing image segmentation",
+      "title_zh": "",
+      "authors": "Kui Xiang; Zhihao Xi; Yu Meng; Jiansheng Chen; Yupeng Deng; Zhenbo Du; Diyou Liu; Jingbo Chen",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.030",
+      "first_pushed_at": "2026-12-26",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-25T04:34:44.481567+00:00"
+  "last_checked_at": "2026-12-26T04:31:28.613208+00:00"
 }
