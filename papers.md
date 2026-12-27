@@ -3265,3 +3265,39 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds
+- 英文标题：An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds
+- DOI：[10.1016/j.jag.2026.105746](https://doi.org/10.1016/j.jag.2026.105746)
+- 作者：Lanying Wang; Wentao Sun; Linlin Xu; Haiyan Guan; Jonathan Li
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜The diurnal cycle of subtropical marine stratocumulus intrinsic cloud albedo retrieved from spaceborne lidar
+- 英文标题：The diurnal cycle of subtropical marine stratocumulus intrinsic cloud albedo retrieved from spaceborne lidar
+- DOI：[10.1016/j.rse.2026.115840](https://doi.org/10.1016/j.rse.2026.115840)
+- 作者：Deyu Wen; Yang Wang; Sihang Xu; Jiahao Guo; Jia Li; Bida Jian; Jiming Li
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Refining urban BRDF retrieval through vegetation-aware extensions of a kernel-driven model: Model development and preliminary evaluation using UAV multi-angle data in Wuhan, China
+- 英文标题：Refining urban BRDF retrieval through vegetation-aware extensions of a kernel-driven model: Model development and preliminary evaluation using UAV multi-angle data in Wuhan, China
+- DOI：[10.1016/j.rse.2026.115829](https://doi.org/10.1016/j.rse.2026.115829)
+- 作者：Tiejun Ye; Tao He; Wenchang Li
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜PolBiDual: Polarimetric bidirectional cross-attention and dual adversarial fusion for object detection
+- 英文标题：PolBiDual: Polarimetric bidirectional cross-attention and dual adversarial fusion for object detection
+- DOI：[10.1016/j.isprsjprs.2026.12.034](https://doi.org/10.1016/j.isprsjprs.2026.12.034)
+- 作者：Xinling Yao; Jia Hao; Geng Tong; Yunyi Bian; Wenrong Si; Yiting Yu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
