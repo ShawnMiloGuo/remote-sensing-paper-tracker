@@ -3301,3 +3301,12 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network
+- 英文标题：Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network
+- DOI：[10.1016/j.rse.2026.115842](https://doi.org/10.1016/j.rse.2026.115842)
+- 作者：Ying Wang; Peng Zhang; Yanlan Wu; Hui Yang; Biao Wang; Chunlin Wang; Xi Zhang; Peijun Du
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

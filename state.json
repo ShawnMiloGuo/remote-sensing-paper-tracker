@@ -6626,7 +6626,25 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115842": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115842",
+      "title_en": "Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network",
+      "title_zh": "",
+      "authors": "Ying Wang; Peng Zhang; Yanlan Wu; Hui Yang; Biao Wang; Chunlin Wang; Xi Zhang; Peijun Du",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115842",
+      "first_pushed_at": "2026-12-28",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-27T04:13:53.946786+00:00"
+  "last_checked_at": "2026-12-28T04:42:55.471241+00:00"
 }
