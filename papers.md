@@ -3310,3 +3310,39 @@
 - 发表日期：2027-03
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Multimodal large language models for remote sensing image understanding: Domain-specific or general-purpose?
+- 英文标题：Multimodal large language models for remote sensing image understanding: Domain-specific or general-purpose?
+- DOI：[10.1016/j.isprsjprs.2026.12.017](https://doi.org/10.1016/j.isprsjprs.2026.12.017)
+- 作者：Qiwei Ma; Chunping Qiu; Xinjun Cheng; Xiaoyu Zhang; Puhong Duan; Ke Yang; Xudong Kang; Shutao Li
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜An integrated framework for nighttime cloud type analysis: combining clustering and semantic segmentation to quantify and predict radiative impacts using ground-based cloud images
+- 英文标题：An integrated framework for nighttime cloud type analysis: combining clustering and semantic segmentation to quantify and predict radiative impacts using ground-based cloud images
+- DOI：[10.1016/j.isprsjprs.2026.12.043](https://doi.org/10.1016/j.isprsjprs.2026.12.043)
+- 作者：Yu-Wen Wu; Nofel Lagrosas; Albert Y. Chen; Sheng-Hsiang Wang; Bing-Qian Wu; Tatsuo Shiina
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Correcting SMAP global soil moisture retrieval biases dominated by subpixel land cover heterogeneity
+- 英文标题：Correcting SMAP global soil moisture retrieval biases dominated by subpixel land cover heterogeneity
+- DOI：[10.1016/j.isprsjprs.2026.12.045](https://doi.org/10.1016/j.isprsjprs.2026.12.045)
+- 作者：Peilin Song; Mengran Wang; Xiaojun Li; Tianjie Zhao; Shengda Niu; Yanlong Sun; Liang He; Yonglan Qian; Zhao Wang; Yirui Sun
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜UAVFF3D: A geometry-aware benchmark for feed-forward UAV 3D reconstruction
+- 英文标题：UAVFF3D: A geometry-aware benchmark for feed-forward UAV 3D reconstruction
+- DOI：[10.1016/j.isprsjprs.2026.12.003](https://doi.org/10.1016/j.isprsjprs.2026.12.003)
+- 作者：Xiang Yang; Yongli Wang; Haifeng Li; Jun Li; Hao Chen; Yunsheng Zhang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
