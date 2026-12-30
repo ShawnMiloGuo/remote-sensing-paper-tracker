@@ -3346,3 +3346,57 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜A cloud and cloud shadow detection algorithm designed for the FY-3 MERSI series during the arctic melt season
+- 英文标题：A cloud and cloud shadow detection algorithm designed for the FY-3 MERSI series during the arctic melt season
+- DOI：[10.1016/j.jag.2026.105749](https://doi.org/10.1016/j.jag.2026.105749)
+- 作者：Xiaoli Chen; Chunxia Zhou; Michel Tsamados; Kexing Xu; Thomas Johnson; Dunwang Lu; Wenxuan Liu
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### JAG · Volume 156｜Spatiotemporal dynamics of global total column water vapor: change trends, driving factors, and wavelet-based long short-term memory artificial intelligence prediction
+- 英文标题：Spatiotemporal dynamics of global total column water vapor: change trends, driving factors, and wavelet-based long short-term memory artificial intelligence prediction
+- DOI：[10.1016/j.jag.2026.105745](https://doi.org/10.1016/j.jag.2026.105745)
+- 作者：Longhao Xu; Kebiao Mao; Zhonghua Guo; Jiancheng Shi; Sayed M. Bateni; Zijin Yuan
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Physics-informed integrated retrieval of land surface temperature and emissivity from airborne LWIR hyperspectral imagery
+- 英文标题：Physics-informed integrated retrieval of land surface temperature and emissivity from airborne LWIR hyperspectral imagery
+- DOI：[10.1016/j.rse.2026.115839](https://doi.org/10.1016/j.rse.2026.115839)
+- 作者：Du Wang; Li-Qin Cao; Hai-Yang Xiong; Wei Ban; Yan-Fei Zhong
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Elevation bias in coastal marsh remote sensing: Causes, corrections, and impacts
+- 英文标题：Elevation bias in coastal marsh remote sensing: Causes, corrections, and impacts
+- DOI：[10.1016/j.rse.2026.115851](https://doi.org/10.1016/j.rse.2026.115851)
+- 作者：Kathryn E.L. Smith
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜Multi-level decoupling and coordination of text-guided visual representation for UAV-based Pine Wilt Disease detection
+- 英文标题：Multi-level decoupling and coordination of text-guided visual representation for UAV-based Pine Wilt Disease detection
+- DOI：[10.1016/j.isprsjprs.2026.12.032](https://doi.org/10.1016/j.isprsjprs.2026.12.032)
+- 作者：Zhiqiang Liu; Cangang Chen; Jizheng Yi; Zengyuan Li; Aibin Chen; Kai Fang
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜ChessMamba: Structure-aware interleaving of state spaces for change detection in remote sensing images
+- 英文标题：ChessMamba: Structure-aware interleaving of state spaces for change detection in remote sensing images
+- DOI：[10.1016/j.isprsjprs.2026.12.024](https://doi.org/10.1016/j.isprsjprs.2026.12.024)
+- 作者：Lei Ding; Tong Liu; Xuanguang Liu; Xiangyun Liu; Haitao Guo; Yuxin Hu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
