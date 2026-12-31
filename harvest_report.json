@@ -1,32 +1,32 @@
 {
-  "run_at": "2026-12-30T04:52:43.750894+00:00",
+  "run_at": "2026-12-31T04:56:48.449209+00:00",
   "journals": {
     "JAG": {
-      "rss_entries": 72,
+      "rss_entries": 74,
       "rss_dois": 0,
-      "crossref_records": 28,
+      "crossref_records": 29,
       "target_volume": "156",
       "target_issue": null,
       "issue_completeness_verified": false,
-      "new_records": 2,
+      "new_records": 1,
       "errors": [],
       "rss_dois_not_in_volume": 0
     },
     "RSE": {
-      "rss_entries": 65,
+      "rss_entries": 67,
       "rss_dois": 0,
-      "crossref_records": 28,
+      "crossref_records": 32,
       "target_volume": "350",
       "target_issue": null,
       "issue_completeness_verified": false,
-      "new_records": 2,
+      "new_records": 4,
       "errors": [],
       "rss_dois_not_in_volume": 0
     },
     "ISPRS JPRS": {
-      "rss_entries": 98,
+      "rss_entries": 100,
       "rss_dois": 0,
-      "crossref_records": 52,
+      "crossref_records": 54,
       "target_volume": "244",
       "target_issue": null,
       "issue_completeness_verified": false,

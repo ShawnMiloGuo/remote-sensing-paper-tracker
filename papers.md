@@ -3400,3 +3400,66 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Multi-source earth observations reveal distinct winter wheat response trajectories to drought-led and heat-led cascading events
+- 英文标题：Multi-source earth observations reveal distinct winter wheat response trajectories to drought-led and heat-led cascading events
+- DOI：[10.1016/j.jag.2026.105740](https://doi.org/10.1016/j.jag.2026.105740)
+- 作者：Rui Yang; Litao Zhou; Hao Yuan; Shichen Gao; Pengzhou Chen; Jianjun Wu
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜A review of archaeological structure detection using remote sensing data in landscape archaeology
+- 英文标题：A review of archaeological structure detection using remote sensing data in landscape archaeology
+- DOI：[10.1016/j.rse.2026.115852](https://doi.org/10.1016/j.rse.2026.115852)
+- 作者：Fen Chen; Tim Van de Voorde
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Process-informed identification of robust critical soil moisture thresholds from satellite drydown dynamics
+- 英文标题：Process-informed identification of robust critical soil moisture thresholds from satellite drydown dynamics
+- DOI：[10.1016/j.rse.2026.115854](https://doi.org/10.1016/j.rse.2026.115854)
+- 作者：Linguang Miao; Zushuai Wei; Linyi Li; Wen Zhang; Tianjie Zhao; Hui Wang; Xi Wang; Zhe Wang; Jie Luo; Lingkui Meng
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜Comparison of Cryo2Ice sea ice freeboard, draft, and thickness with upward looking sonar in Fram Strait: Uncertainties and implications for validation
+- 英文标题：Comparison of Cryo2Ice sea ice freeboard, draft, and thickness with upward looking sonar in Fram Strait: Uncertainties and implications for validation
+- DOI：[10.1016/j.rse.2026.115843](https://doi.org/10.1016/j.rse.2026.115843)
+- 作者：Christopher J. Picard; Waleed Abdalati; Walter N. Meier; Svetlana Divina; Dmitry V. Divine
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### RSE · Volume 350｜CropIDEA: Bridging the gap between embedding-based datasets and multi-class crop mapping via crop spectral indices
+- 英文标题：CropIDEA: Bridging the gap between embedding-based datasets and multi-class crop mapping via crop spectral indices
+- DOI：[10.1016/j.rse.2026.115846](https://doi.org/10.1016/j.rse.2026.115846)
+- 作者：Anqi Li; Kai Tang; Tianyu Liu; Zeteng Li; Yue Dou; Xuehong Chen; Jin Chen
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜RIFTES: An RTM- and iteration-free temperature-emissivity separation framework for accurate and efficient clear-sky land surface temperature retrieval
+- 英文标题：RIFTES: An RTM- and iteration-free temperature-emissivity separation framework for accurate and efficient clear-sky land surface temperature retrieval
+- DOI：[10.1016/j.isprsjprs.2026.12.046](https://doi.org/10.1016/j.isprsjprs.2026.12.046)
+- 作者：Huanyu Zhang; Bo-Hui Tang; Yun Jiang; Menglin Si; Frank M. Göttsche; Tian Hu; Yuanliang Cheng; Zhao-Liang Li
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜PACE-VIO: Pointwise uncertainty-aware compressed visual–inertial odometry for real-time underwater localization
+- 英文标题：PACE-VIO: Pointwise uncertainty-aware compressed visual–inertial odometry for real-time underwater localization
+- DOI：[10.1016/j.isprsjprs.2026.12.042](https://doi.org/10.1016/j.isprsjprs.2026.12.042)
+- 作者：Rui Huang; Nan Shen; Song Yang; Lihong Tang; Han Liu; Liang Chen
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
