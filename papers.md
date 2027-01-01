@@ -3463,3 +3463,30 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### RSE · Volume 350｜LowAlt-GPT: A multimodal large language model for UAV scene vision-language understanding
+- 英文标题：LowAlt-GPT: A multimodal large language model for UAV scene vision-language understanding
+- DOI：[10.1016/j.rse.2026.115844](https://doi.org/10.1016/j.rse.2026.115844)
+- 作者：Keyu Lu; Xin Zhao; Manchun Li
+- 卷期：Volume 350
+- 发表日期：2027-03
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜MONO-HYDRA++: Real-time monocular scene graph construction with multi-task learning for 3D indoor mapping
+- 英文标题：MONO-HYDRA++: Real-time monocular scene graph construction with multi-task learning for 3D indoor mapping
+- DOI：[10.1016/j.isprsjprs.2026.12.019](https://doi.org/10.1016/j.isprsjprs.2026.12.019)
+- 作者：U.V.B.L. Udugama; George Vosselman; Francesco Nex
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
+
+### ISPRS JPRS · Volume 244｜An improved semi-analytical model for estimating global water clarity based on the color window method
+- 英文标题：An improved semi-analytical model for estimating global water clarity based on the color window method
+- DOI：[10.1016/j.isprsjprs.2026.12.049](https://doi.org/10.1016/j.isprsjprs.2026.12.049)
+- 作者：Chao Huang; Wenyu Liu; Yunmei Li; Kun Shi; Zhubin Zheng; Xianzhang Dong; Heng Lyu; Gaolun Wang; Yuxin Zhu; Jianzhong Li; Shaotian Li; Yiming Yang; Qiang Liu
+- 卷期：Volume 244
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏

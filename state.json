@@ -6950,7 +6950,61 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.rse.2026.115844": {
+      "journal": "RSE",
+      "doi": "10.1016/j.rse.2026.115844",
+      "title_en": "LowAlt-GPT: A multimodal large language model for UAV scene vision-language understanding",
+      "title_zh": "",
+      "authors": "Keyu Lu; Xin Zhao; Manchun Li",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-03",
+      "volume": "350",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.rse.2026.115844",
+      "first_pushed_at": "2027-01-01",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.019": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.019",
+      "title_en": "MONO-HYDRA++: Real-time monocular scene graph construction with multi-task learning for 3D indoor mapping",
+      "title_zh": "",
+      "authors": "U.V.B.L. Udugama; George Vosselman; Francesco Nex",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.019",
+      "first_pushed_at": "2027-01-01",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.isprsjprs.2026.12.049": {
+      "journal": "ISPRS JPRS",
+      "doi": "10.1016/j.isprsjprs.2026.12.049",
+      "title_en": "An improved semi-analytical model for estimating global water clarity based on the color window method",
+      "title_zh": "",
+      "authors": "Chao Huang; Wenyu Liu; Yunmei Li; Kun Shi; Zhubin Zheng; Xianzhang Dong; Heng Lyu; Gaolun Wang; Yuxin Zhu; Jianzhong Li; Shaotian Li; Yiming Yang; Qiang Liu",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "244",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.049",
+      "first_pushed_at": "2027-01-01",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2026-12-31T04:56:48.449209+00:00"
+  "last_checked_at": "2027-01-01T05:18:12.948892+00:00"
 }
