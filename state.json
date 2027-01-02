@@ -7004,7 +7004,25 @@
       "read": false,
       "metadata_source": "Crossref",
       "verification": "volume metadata matched; official issue completeness not verified"
+    },
+    "10.1016/j.jag.2026.105734": {
+      "journal": "JAG",
+      "doi": "10.1016/j.jag.2026.105734",
+      "title_en": "Spatiotemporal fusion for estuarine pCO2 retrieval: The dominance of spatial texture fidelity over radiometric accuracy",
+      "title_zh": "",
+      "authors": "Xinglong Zhang; Shanxin Guo; Hongming Yao; Zhaolin Li; Jingwen Wang; Luyi Sun; Jinsong Chen; Mark J. Hopwood; Jinyuan Wang; Yifan Song",
+      "affiliations_zh": "作者单位暂未获取",
+      "publication_date": "2027-02",
+      "volume": "156",
+      "issue": "",
+      "summary_zh": "",
+      "url": "https://doi.org/10.1016/j.jag.2026.105734",
+      "first_pushed_at": "2027-01-02",
+      "favorite": false,
+      "read": false,
+      "metadata_source": "Crossref",
+      "verification": "volume metadata matched; official issue completeness not verified"
     }
   },
-  "last_checked_at": "2027-01-01T05:18:12.948892+00:00"
+  "last_checked_at": "2027-01-02T04:47:58.926476+00:00"
 }

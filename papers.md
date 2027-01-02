@@ -3490,3 +3490,12 @@
 - 发表日期：2027-02
 - 中文标题及摘要：待翻译
 - 状态：未读、未收藏
+
+### JAG · Volume 156｜Spatiotemporal fusion for estuarine pCO2 retrieval: The dominance of spatial texture fidelity over radiometric accuracy
+- 英文标题：Spatiotemporal fusion for estuarine pCO2 retrieval: The dominance of spatial texture fidelity over radiometric accuracy
+- DOI：[10.1016/j.jag.2026.105734](https://doi.org/10.1016/j.jag.2026.105734)
+- 作者：Xinglong Zhang; Shanxin Guo; Hongming Yao; Zhaolin Li; Jingwen Wang; Luyi Sun; Jinsong Chen; Mark J. Hopwood; Jinyuan Wang; Yifan Song
+- 卷期：Volume 156
+- 发表日期：2027-02
+- 中文标题及摘要：待翻译
+- 状态：未读、未收藏
